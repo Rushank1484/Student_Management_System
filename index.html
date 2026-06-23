@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Management Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="hero-copy">
+        <h1>Student Management Dashboard</h1>
+        <p>View the student record file served from the CLI backend.</p>
+      </div>
+      <div class="hero-actions">
+        <button id="reloadButton">Reload students</button>
+        <p class="hint">Run <code>python app.py</code> to update records via CLI and refresh this page.</p>
+      </div>
+    </header>
+
+    <section class="summary-cards">
+      <article class="card">
+        <span class="card-label">Students</span>
+        <strong id="studentCount">0</strong>
+      </article>
+      <article class="card card-secondary">
+        <span class="card-label">Last refreshed</span>
+        <strong id="refreshTime">—</strong>
+      </article>
+    </section>
+
+    <section id="tableContainer" class="table-container">
+      <div class="table-header">
+        <h2>Student records</h2>
+      </div>
+      <div class="loading">Loading student records...</div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
